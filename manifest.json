@@ -1,7 +1,7 @@
 {
     "manifest_version" : 2,
-    "name" : "CivicPlus Toolkit v3 Firefox",
-    "description" : "Firefox extension to enchance CivicPlus websites for employees and customers",
+    "name" : "CivicPlus Toolkit v3",
+    "description" : "Extension to enchance CivicPlus websites for employees and customers",
     "version" : "0.1",
 
     "background" : {
@@ -16,6 +16,13 @@
             ]
         }
     ],
+
+    "browser_specific_settings": {
+        "gecko": {
+            "id": "dave.j.hazelwood@gmail.com"
+        }
+    },
+
     "permissions": [
         "tabs",
         "downloads",
