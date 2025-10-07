@@ -1,0 +1,26 @@
+{
+    "manifest_version" : 2,
+    "name" : "CivicPlus Toolkit v3 Firefox",
+    "description" : "Firefox extension to enchance CivicPlus websites for employees and customers",
+    "version" : "0.1",
+
+    "background" : {
+        "scripts" : ["background.js"]
+    },
+
+    "content_scripts" : [
+        {
+            "matches" : ["*://*/*"],
+            "js" : [
+                "scripts/on-load/prevent-timeout.js"
+            ]
+        }
+    ],
+    "permissions": [
+        "tabs",
+        "downloads",
+        "storage",
+        "contextMenus",
+        "*://*/*"
+  ]
+}
