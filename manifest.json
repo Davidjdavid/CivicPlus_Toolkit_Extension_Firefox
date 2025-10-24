@@ -5,14 +5,40 @@
     "version" : "0.1",
 
     "background" : {
-        "scripts" : ["background.js"]
+        "scripts" : [
+            "background.js",
+            "scripts/external/jquery-3.3.1.min.js"
+        ]
     },
 
     "content_scripts" : [
         {
             "matches" : ["*://*/*"],
             "js" : [
-                "scripts/on-load/prevent-timeout.js"
+                "scripts/on-load/jquery-3.3.1.min.js",
+                "scripts/on-load/adfs.js",
+                "scripts/on-load/allow-open-in-new-tab.js",
+                "scripts/on-load/auto-dismiss-help-welcome.js",
+                "scripts/on-load/cp-ImportFancyButton.js",
+                "scripts/on-load/cp-MultipleCategoryUpload.js",
+                "scripts/on-load/cp-MultipleItemUpload.js",
+                "scripts/on-load/cp-MultipleQuickLinks.js",
+                "scripts/on-load/cp-tools-status.js",
+                "scripts/on-load/download-xml-css.js",
+                "scripts/on-load/enforce-advanced-styles-text-limits.js",
+                "scripts/on-load/graphic-link-advanced-style-helper.js",
+                "scripts/on-load/graphic-link-autofill.js",
+                "scripts/on-load/input-focus.js",
+                "scripts/on-load/module-icons.js",
+                "scripts/on-load/on-load-template.js",
+                "scripts/on-load/prevent-timeout.js",
+                "scripts/on-load/quick-link-autofill.js",
+                "scripts/on-load/remember-image-picker-state.js",
+                "scripts/on-load/theme-manager-enhancer.js",
+                "scripts/on-load/title-changer.js",
+                "scripts/on-load/widget-skin-advanced-style-helper.js",
+                "scripts/on-load/widget-skin-default-override.js",
+                "scripts/on-load/xml-change-alerts.js"
             ]
         }
     ],
@@ -29,5 +55,5 @@
         "storage",
         "contextMenus",
         "*://*/*"
-  ]
+    ]
 }
